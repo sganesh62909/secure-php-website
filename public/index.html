@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1">
+
+    <meta http-equiv="Content-Security-Policy"
+          content="default-src 'self';
+                   script-src 'self';
+                   object-src 'none';
+                   base-uri 'none';
+                   form-action 'self'">
+
+    <title>Secure Product Search</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+
+<body>
+    <main class="container">
+        <h1>Secure Product Search</h1>
+
+        <p>Search our electronic product catalog.</p>
+
+        <form id="searchForm">
+            <label for="search">Product Name</label>
+
+            <input type="text"
+                   id="search"
+                   placeholder="Enter a product name"
+                   maxlength="100"
+                   required>
+
+            <button type="submit">Search</button>
+        </form>
+
+        <p id="message" role="status"></p>
+
+        <ul id="results"></ul>
+    </main>
+</body>
+</html>
